@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login Page</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+
+<body>
+  <div class="login-container">
+    <div class="login-box">
+      <img src="/assets/logo..jpg" alt="Logo" class="logo" />
+      <h2>Log In</h2>
+      <form action="/components/Dashbaord.html" method="get">
+        <input type="text" placeholder="Username" />
+        <input type="text" placeholder="Password" />
+        <a href="#" class="forgot">Forgot Password?</a>
+        <a href="/components/Dashbaord.html"><button type="submit" class="login-btn">Login</button></a>
+      </form>
+
+    </div>
+  </div>
+
+
+
+
+
+  
+  <!-- side bar -->
+  <div class="sidebar">
+    <a href="#"><i class="fas fa-tachometer-alt icon-size"></i>Dashboard</a>
+    <hr>
+    <!-- PRODUCT MENU -->
+<label class="product-label">
+  <a href="#"><i class="fas fa-utensils icon-size"></i> Product</a>
+  
+  <!-- Hidden checkbox to toggle submenu -->
+  <input type="checkbox" id="product-toggle">
+
+  <!-- Submenu -->
+  <div class="submenu">
+    <a href="/components/create product page.html"><i class="fa-solid fa-square-plus"></i> Create Product</a>
+    <a href="/components/All product.html"><i class="fa-regular fa-clipboard"></i> All Product</a>
+    <a href="/components/category page.html"><i class="fa-solid fa-table-cells-large"></i> Category</a>
+  </div>
+</label>
+<hr>
+
+    <hr>
+    <a href="#"><i class="fas fa-users icon-size "></i> People</a>
+    <hr>
+    <a href="#"><i class="fas fa-chart-line icon-size"></i> Reports</a>
+    <hr>
+    <a href="#"><i class="fas fa-cog icon-size"></i> Settings</a>
+    <hr>
+  </div>
+  <div class="main-content">
+    <!-- header -->
+    <header>
+      <div class="left-section">
+        <img src="/assets/logo..jpg" alt="Logo">
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+      <div class="right-section">
+        <button class="pos-btn"><a href="/components/pos page.html">POS</a></button>
+        <i class="fa-regular fa-bell"></i>
+        <img src="profile.jpg" alt="Profile" class="profile">
+      </div>
+    </header>
+    <!-- main -->
+    <div class="Dashbaord-contents">
+      <div class="summary-cards">
+        <div class="card">
+          <i class="fas fa-dollar-sign card-icon sales"></i>
+          <div>
+            <p>Sales</p>
+            <strong>$850.00</strong>
+          </div>
+        </div>
+        <div class="card">
+          <i class="fas fa-shopping-basket card-icon products"></i>
+          <div>
+            <p>Products</p>
+            <strong>235</strong>
+          </div>
+        </div>
+        <div class="card">
+          <i class="fas fa-chart-pie card-icon income"></i>
+          <div>
+            <p>Income</p>
+            <strong>$2350.00</strong>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="main-row">
+        <div class="chart-container">
+          <h3>Sale This Years</h3>
+          <div class="chart-placeholder">
+            <img src="/assets/grapich.revenues.jpg" alt="">
+          </div>
+        </div>
+
+        <div class="top-selling">
+          <h3>Top Selling Products (2025)</h3>
+          <div class="slider-placeholder">
+            <img src="/assets/hot coffe.jpg" alt="Spaghetti Carbonara">
+            <p><strong>Hot Latte</strong></p>
+            <p>$1.25</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer>
+      Assignment Restaurant Manager
+      <p>&copy; 2025 Developed by group1. All rights reserved - v1.0</p>
+    </footer>
+  </div>
+
+
+
+
+
+
+
+  
+    <!-- header -->
+    <header>
+        <div class="left-section">
+            <img src="/assets/logo..jpg" alt="Logo">
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+        <div class="right-section">
+            <button class="Dashbaord-btn"><a href="/components/Dashbaord.html">Dashbaord</a></button>
+            <i class="fa-regular fa-bell"></i>
+            <img src="profile.jpg" alt="Profile" class="profile">
+        </div>
+    </header>
+    <!-- main -->
+    <div class="container">
+        <!-- LEFT SIDE -->
+        <div class="left-panel">
+
+            <input type="text" class="search-input" placeholder="Search...">
+
+            <table class="product-table">
+                <thead>
+                    <tr>
+                        <th>Products</th>
+                        <th>Price</th>
+                        <th>Qty</th>
+                        <th>Subtotal</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Hot Latte </td>
+                        <td>$128.00</td>
+                        <td>1</td>
+                        <td>$128.00</td>
+                    </tr>
+                    <tr>
+                        <td>Green Tea</td>
+                        <td>$5.00</td>
+                        <td>2</td>
+                        <td>$10.00</td>
+                    </tr>
+                    <tr>
+                        <td>Ice Capucino</td>
+                        <td>$23.00</td>
+                        <td>1</td>
+                        <td>$23.00</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="total-bar">
+                Total Payable: $161.00
+            </div>
+
+            <div class="inputs-row">
+                <div>
+                    <label>Tax</label>
+                    <input type="number" value="2"> %
+                </div>
+                <div>
+                    <label>Discount</label>
+                    <input type="number" value="2"> $
+                </div>
+                <div>
+                    <label>Shipping</label>
+                    <input type="number" value="4"> $
+                </div>
+            </div>
+
+            <div class="action-buttons">
+                <button class="reset">Reset</button>
+                <button class="paynow">Pay Now</button>
+                <button class="draft">Draft</button>
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="right-panel">
+            <div class="right-page-panel">
+
+                <!-- Hidden checkbox toggle -->
+                <input type="checkbox" id="rightside-page-toggle" />
+
+                <!-- Button to open the rightside panel -->
+                <label for="rightside-page-toggle" class="rightside-page-open-btn">List of Category</label>
+
+                <!-- Overlay -->
+                <label for="rightside-page-toggle" id="rightside-page-overlay"></label>
+
+                <!-- Slide-in right side panel -->
+                <div class="rightside-page-panel">
+                    <div class="rightside-page-panel-header">
+                        <h2>List Category</h2>
+                        <label for="rightside-page-toggle" class="rightside-page-close-btn">&times;</label>
+                    </div>
+
+                    <div class="rightside-page-category-container">
+                        <div class="rightside-page-category-card">
+                            <img src="https://cdn-icons-png.flaticon.com/512/857/857681.png" alt="All Category" />
+                            <p>All Category</p>
+                        </div>
+
+                        <div class="rightside-page-category-card">
+                            <img src="https://cdn-icons-png.flaticon.com/512/3075/3075977.png" alt="Fast Foods" />
+                            <p>Fast Foods</p>
+                        </div>
+
+                        <div class="rightside-page-category-card">
+                            <img src="https://cdn-icons-png.flaticon.com/512/2738/2738730.png" alt="Hard Drink" />
+                            <p>Hard Drink</p>
+                        </div>
+
+                        <div class="rightside-page-category-card">
+                            <img src="" alt="Soft Drink" />
+                            <p>Soft Drink</p>
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+            </div>
+
+
+            <input class="search-product" placeholder="Scan/Search Product by Code or Name">
+
+            <div class="product-grid">
+
+                <div class="item">
+                    <img src="/assets/ice..latte.jpg">
+                    <p class="name">Ice Latte</p>
+                    <p class="price">$1.25</p>
+                </div>
+
+                <div class="item">
+                    <img src="/assets/capucino.jpg">
+                    <p class="name">Hot cappucino</p>
+                    <p class="price">$1.00</p>
+                </div>
+
+                <div class="item">
+                    <img src="/assets/hot coffe.jpg">
+                    <p class="name">Hot latte</p>
+                    <p class="price">$1.25</p>
+                </div>
+
+                <div class="item">
+                    <img src="/assets/green tea.jpg">
+                    <p class="name">Green Tea</p>
+                    <p class="price">$1.00</p>
+                </div>
+
+                <div class="item">
+                    <img src="/assets/matcha.jpg">
+                    <p class="name">Matcha latte</p>
+                    <p class="price">$2.00</p>
+                </div>
+
+                <div class="item">
+                    <img src="/assets/hot amricano.jpg">
+                    <p class="name">Hot coffe</p>
+                    <p class="price">$1.00</p>
+                </div>
+
+            </div>
+            <div class="pagination">
+                <button>&lt;</button>
+                <button class="active">1</button>
+                <button>2</button>
+                <button>&gt;</button>
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+
+    
+  <!-- side bar -->
+    <!-- side bar -->
+  <div class="sidebar">
+    <a href="#"><i class="fas fa-tachometer-alt icon-size"></i>Dashboard</a>
+    <hr>
+    <!-- PRODUCT MENU -->
+<label class="product-label">
+  <a href="#"><i class="fas fa-utensils icon-size"></i> Product</a>
+  
+  <!-- Hidden checkbox to toggle submenu -->
+  <input type="checkbox" id="product-toggle">
+
+  <!-- Submenu -->
+  <div class="submenu">
+    <a href="/components/create product page.html"><i class="fa-solid fa-square-plus"></i> Create Product</a>
+    <a href="/components/All product.html"><i class="fa-regular fa-clipboard"></i> All Product</a>
+    <a href="/components/category page.html"><i class="fa-solid fa-table-cells-large"></i> Category</a>
+  </div>
+</label>
+<hr>
+
+    <hr>
+    <a href="#"><i class="fas fa-users icon-size "></i> People</a>
+    <hr>
+    <a href="#"><i class="fas fa-chart-line icon-size"></i> Reports</a>
+    <hr>
+    <a href="#"><i class="fas fa-cog icon-size"></i> Settings</a>
+    <hr>
+  </div>
+  
+  <div class="main-content">
+    <!-- header -->
+    <header>
+      <div class="left-section">
+        <img src="/assets/logo..jpg" alt="Logo">
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+      <div class="right-section">
+        <button class="pos-btn"><a href="/components/pos page.html">POS</a></button>
+        <i class="fa-regular fa-bell"></i>
+        <img src="profile.jpg" alt="Profile" class="profile">
+      </div>
+    </header>
+    <!-- main -->
+
+     <div class="create-main-content">
+        <h2>Create Product</h2>
+        <hr>
+
+        <div class="create-form-section">
+
+            <!-- Left side -->
+            <div class="create-form-left">
+                <div class="create-form-grid">
+
+                    <div class="create-form-group">
+                        <label>Name*</label>
+                        <input type="text" placeholder="Enter product name">
+                    </div>
+
+                    <div class="create-form-group">
+                        <label>Category 3*</label>
+                        <input type="text" placeholder="Enter category 3">
+                    </div>
+
+                    <div class="create-form-group">
+                        <label>Category 1*</label>
+                        <input type="text" placeholder="Enter category 1">
+                    </div>
+
+                    <div class="create-form-group">
+                        <label>Category 4*</label>
+                        <input type="text" placeholder="Enter category 4">
+                    </div>
+
+                    <div class="create-form-group">
+                        <label>Category 2*</label>
+                        <input type="text" placeholder="Enter category 2">
+                    </div>
+
+                    <div class="create-form-group">
+                        <label>Category 5*</label>
+                        <input type="text" placeholder="Enter category 5">
+                    </div>
+
+                </div>
+
+                <button class="create-submit-btn">Submit</button>
+            </div>
+
+            <!-- Right side -->
+            <div class="create-form-right">
+                <h4>Multiple Image</h4>
+                <div class="create-upload-box">
+                    Drag & Drop Multiple images<br>For product<br><br>
+                    (or) <span style="color:#007bff; cursor:pointer;">Select</span>
+                </div>
+            </div>
+
+        </div>
+    </div>
+    <footer>
+      Assignment Restaurant Manager
+      <p>&copy; 2025 Developed by group1. All rights reserved - v1.0</p>
+    </footer>
+  </div>
+
+
+
+<!-- side bar -->
+    <!-- side bar -->
+    <div class="sidebar">
+        <a href="#"><i class="fas fa-tachometer-alt icon-size"></i>Dashboard</a>
+        <hr>
+        <!-- PRODUCT MENU -->
+        <label class="product-label">
+            <a href="#"><i class="fas fa-utensils icon-size"></i> Product</a>
+
+            <!-- Hidden checkbox to toggle submenu -->
+            <input type="checkbox" id="product-toggle">
+
+            <!-- Submenu -->
+            <div class="submenu">
+                <a href="/components/create product page.html"><i class="fa-solid fa-square-plus"></i> Create
+                    Product</a>
+                <a href="/components/All product.html"><i class="fa-regular fa-clipboard"></i> All Product</a>
+                <a href="/components/category page.html"><i class="fa-solid fa-table-cells-large"></i> Category</a>
+            </div>
+        </label>
+        <hr>
+
+        <hr>
+        <a href="#"><i class="fas fa-users icon-size "></i> People</a>
+        <hr>
+        <a href="#"><i class="fas fa-chart-line icon-size"></i> Reports</a>
+        <hr>
+        <a href="#"><i class="fas fa-cog icon-size"></i> Settings</a>
+        <hr>
+    </div>
+
+    <div class="main-content">
+        <!-- header -->
+        <header>
+            <div class="left-section">
+                <img src="/assets/logo..jpg" alt="Logo">
+                <div class="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+            <div class="right-section">
+                <button class="pos-btn"><a href="/components/pos page.html">POS</a></button>
+                <i class="fa-regular fa-bell"></i>
+                <img src="profile.jpg" alt="Profile" class="profile">
+            </div>
+        </header>
+        <!-- main -->
+        <div class="cotegor">
+            <section class="category-list-section">
+                <h2>Category</h2>
+                <hr>
+                <br>
+                <div class="actions-bar">
+                    <div class="search-box">
+                        <span class="search-icon">🔍</span>
+                        <input type="text" id="categorySearch" placeholder="Search this table">
+                    </div>
+                    <br>
+                    <button class="btn-create">
+                        <span style="margin-right: 5px;">➕</span> Create
+                    </button>
+                </div>
+                <br>
+
+                <table class="category-table" id="categoryTable">
+                    <thead>
+                        <tr>
+                            <th><input type="checkbox"></th>
+                            <th>Category Code <span>↕️</span></th>
+                            <th>Category Name <span>↕️</span></th>
+                            <th>Action</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>C00005</td>
+                            <td>Main Food</td>
+                            <td>📝❌</td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>C00004</td>
+                            <td>Fast Food</td>
+                            <td>📝❌</td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>C00003</td>
+                            <td>Tea</td>
+                            <td>📝❌</td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>C00002</td>
+                            <td>Latte</td>
+                            <td>📝❌</td>
+                        </tr>
+                        <tr>
+                            <td><input type="checkbox"></td>
+                            <td>C00001</td>
+                            <td>Soft Drink</td>
+                            <td>📝❌</td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div class="table-footer">
+                    <div class="rows-per-page-controls">
+                        <label for="rowsPerPage">Rows per page:</label>
+                        <select id="rowsPerPage">
+                            <option value="10">10</option>
+                            <option value="20">20</option>
+                            <option value="50">50</option>
+                        </select>
+                    </div>
+
+                    <div class="pagination-info">
+                        1-5 of 5 <span class="prev-next">prev next</span>
+                    </div>
+                </div>
+
+            </section>
+        </div>
+
+        <footer>
+            Assignment Restaurant Manager
+            <p>&copy; 2025 Developed by group1. All rights reserved - v1.0</p>
+        </footer>
+    </div>
+
+
+
+    
+  <!-- side bar -->
+  <div class="sidebar">
+    <a href="#"><i class="fas fa-tachometer-alt icon-size"></i>Dashboard</a>
+    <hr>
+    <!-- PRODUCT MENU -->
+<label class="product-label">
+  <a href="#"><i class="fas fa-utensils icon-size"></i> Product</a>
+  
+  <!-- Hidden checkbox to toggle submenu -->
+  <input type="checkbox" id="product-toggle">
+
+  <!-- Submenu -->
+  <div class="submenu">
+    <a href="/components/create product page.html"><i class="fa-solid fa-square-plus"></i> Create Product</a>
+    <a href="/components/All product.html"><i class="fa-regular fa-clipboard"></i> All Product</a>
+    <a href="/components/category page.html"><i class="fa-solid fa-table-cells-large"></i> Category</a>
+  </div>
+</label>
+<hr>
+
+    <hr>
+    <a href="#"><i class="fas fa-users icon-size "></i> People</a>
+    <hr>
+    <a href="#"><i class="fas fa-chart-line icon-size"></i> Reports</a>
+    <hr>
+    <a href="#"><i class="fas fa-cog icon-size"></i> Settings</a>
+    <hr>
+  </div>
+  <div class="main-content">
+    <!-- header -->
+    <header>
+      <div class="left-section">
+        <img src="/assets/logo..jpg" alt="Logo">
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+      <div class="right-section">
+        <button class="pos-btn"><a href="/components/pos page.html">POS</a></button>
+        <i class="fa-regular fa-bell"></i>
+        <img src="profile.jpg" alt="Profile" class="profile">
+      </div>
+    </header>
+    
+  <div class="all-product-dashboard-container">
+    <main class="all-product-main-content">
+      <section class="all-product-product-list-section">
+
+        <h2 class="all-product-section-title">All Products</h2>
+        <hr class="all-product-hr">
+
+        <div class="all-product-actions-bar">
+          <div class="all-product-search-box">
+            <span class="all-product-search-icon">🔍</span>
+            <input type="text" placeholder="Search this table" class="all-product-search-input" />
+          </div>
+
+          <div class="all-product-buttons-group">
+            <button class="all-product-btn-filter">Filter</button>
+            <button class="all-product-btn-pdf">PDF</button>
+            <button class="all-product-btn-excel">EXCEL</button>
+            <button class="all-product-btn-import">Import Customers</button>
+            <button class="all-product-btn-create">Create</button>
+          </div>
+        </div>
+
+        <table class="all-product-table">
+          <thead class="all-product-thead">
+            <tr>
+              <th class="all-product-th"><input type="checkbox" class="all-product-checkbox"></th>
+              <th class="all-product-th">Image</th>
+              <th class="all-product-th">Type</th>
+              <th class="all-product-th">Name</th>
+              <th class="all-product-th">Code</th>
+              <th class="all-product-th">Brand</th>
+              <th class="all-product-th">Category</th>
+              <th class="all-product-th">Cost</th>
+              <th class="all-product-th">Price</th>
+              <th class="all-product-th">Unit</th>
+              <th class="all-product-th">Quantity</th>
+              <th class="all-product-th">Action</th>
+            </tr>
+          </thead>
+
+          <tbody class="all-product-tbody">
+            <tr class="all-product-tr">
+              <td class="all-product-td"><input type="checkbox" class="all-product-checkbox"></td>
+              <td class="all-product-td">🥤</td>
+              <td class="all-product-td">Service</td>
+              <td class="all-product-td">Coca</td>
+              <td class="all-product-td">89678000</td>
+              <td class="all-product-td">Siem Reap</td>
+              <td class="all-product-td">Soft Drink</td>
+              <td class="all-product-td">---</td>
+              <td class="all-product-td">25.00</td>
+              <td class="all-product-td">---</td>
+              <td class="all-product-td">---</td>
+              <td class="all-product-td">⚙️ 🗑</td>
+            </tr>
+
+            <tr class="all-product-tr">
+              <td class="all-product-td"><input type="checkbox" class="all-product-checkbox"></td>
+              <td class="all-product-td">🍝</td>
+              <td class="all-product-td">Single</td>
+              <td class="all-product-td">Spaghetti</td>
+              <td class="all-product-td">123456</td>
+              <td class="all-product-td">Siem Reap</td>
+              <td class="all-product-td">Main Food</td>
+              <td class="all-product-td">100.00</td>
+              <td class="all-product-td">120.00</td>
+              <td class="all-product-td">Pack</td>
+              <td class="all-product-td">0 Pack</td>
+              <td class="all-product-td">⚙️ 🗑</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="all-product-table-footer">
+          <div class="all-product-table-footer-rows-selector">
+            Rows per page:
+            <select class="all-product-select">
+              <option class="all-product-option">10</option>
+              <option class="all-product-option">20</option>
+              <option class="all-product-option">50</option>
+            </select>
+          </div>
+
+          <div class="all-product-table-footer-pagination">
+            1–2 of 2
+            <span class="all-product-pagination-controls">prev next</span>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+    <footer>
+      Assignment Restaurant Manager
+      <p>&copy; 2025 Developed by group1. All rights reserved - v1.0</p>
+    </footer>
+  </div>
+
+</body>
+
+</html>
